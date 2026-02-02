@@ -26,6 +26,7 @@ export type CreateVendorWorkflowInput = {
     metadata?: Record<string, unknown>
   }[]
   authIdentityId: string
+  createdByAdmin?: boolean
 }
 
 const createVendorWorkflow = createWorkflow(

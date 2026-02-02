@@ -13,7 +13,7 @@ export default defineMiddlewares({
       matcher: "/vendors",
       method: ["POST"],
       middlewares: [
-        authenticate("vendor", ["session", "bearer"], {
+        authenticate(["admin", "vendor"], ["session", "bearer"], {
           allowUnregistered: true,
         }),
         validateAndTransformBody(PostVendorCreateSchema),

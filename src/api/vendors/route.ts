@@ -34,7 +34,7 @@ export const POST = async (
 ) => {
   // If `actor_id` is present, the request carries 
   // authentication for an existing vendor admin
-  if (req.auth_context?.actor_id) {
+  if (req.auth_context?.actor_id && req.auth_context?.actor_type === "vendor") {
     throw new MedusaError(
       MedusaError.Types.INVALID_DATA,
       "Request already authenticated as a vendor."

@@ -1,4 +1,4 @@
-import { CreateProductWorkflowInputDTO } from "@medusajs/framework/types"
+import { AdminCreateProduct, CreateProductWorkflowInputDTO } from "@medusajs/framework/types"
 import { 
   createWorkflow, 
   transform, 
@@ -15,7 +15,7 @@ import { Modules } from "@medusajs/framework/utils"
 
 type WorkflowInput = {
   vendor_admin_id: string
-  product: CreateProductWorkflowInputDTO
+  product: AdminCreateProduct
 }
 
 const createVendorProductWorkflow = createWorkflow(
