@@ -1,4 +1,3 @@
-import { CreateProductWorkflowInputDTO } from "@medusajs/framework/types"
 import { 
   createWorkflow, 
   transform, 

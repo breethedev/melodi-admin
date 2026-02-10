@@ -8,69 +8,139 @@
   </a>
 </p>
 <h1 align="center">
-  Medusa
+  Melodi Admin Backend
 </h1>
 
 <h4 align="center">
-  <a href="https://docs.medusajs.com">Documentation</a> |
-  <a href="https://www.medusajs.com">Website</a>
+  <a href="https://docs.medusajs.com">Medusa Documentation</a> |
+  <a href="../melodi">Frontend Repository</a>
 </h4>
 
 <p align="center">
-  Building blocks for digital commerce
-</p>
-<p align="center">
-  <a href="https://github.com/medusajs/medusa/blob/master/CONTRIBUTING.md">
-    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat" alt="PRs welcome!" />
-  </a>
-    <a href="https://www.producthunt.com/posts/medusa"><img src="https://img.shields.io/badge/Product%20Hunt-%231%20Product%20of%20the%20Day-%23DA552E" alt="Product Hunt"></a>
-  <a href="https://discord.gg/xpCwq3Kfn8">
-    <img src="https://img.shields.io/badge/chat-on%20discord-7289DA.svg" alt="Discord Chat" />
-  </a>
-  <a href="https://twitter.com/intent/follow?screen_name=medusajs">
-    <img src="https://img.shields.io/twitter/follow/medusajs.svg?label=Follow%20@medusajs" alt="Follow @medusajs" />
-  </a>
+  E-commerce backend and admin API for the Melodi music platform
 </p>
 
-## Compatibility
+## About Melodi Admin
 
-This starter is compatible with versions >= 2 of `@medusajs/medusa`. 
+This is the backend API and admin system for the Melodi music platform. Built with [Medusa.js](https://medusajs.com), it provides:
+
+- **Marketplace Module**: Custom marketplace functionality for music products and services
+- **E-commerce API**: Product catalog, cart, checkout, and order management
+- **Admin Dashboard**: Content management and analytics interface
+- **User Management**: Authentication, profiles, and subscription handling
+- **Payment Processing**: Secure transaction handling and billing
+
+## Features
+
+- 🎵 **Music Marketplace**: Specialized commerce modules for digital music products
+- 🛒 **E-commerce Core**: Full-featured shopping cart and checkout experience
+- 👥 **User Management**: Authentication and profile management
+- 📊 **Admin Dashboard**: Comprehensive backend management interface
+- 🔧 **API-First**: RESTful APIs for seamless frontend integration
+- 🔒 **Secure**: Built-in authentication and authorization
+
+## Tech Stack
+
+- **Framework**: Medusa.js v2.13+
+- **Database**: PostgreSQL (production) / SQLite (development)
+- **Runtime**: Node.js 20+
+- **Language**: TypeScript
+- **Testing**: Jest with integration test suites
 
 ## Getting Started
 
-Visit the [Quickstart Guide](https://docs.medusajs.com/learn/installation) to set up a server.
+### Prerequisites
 
-Visit the [Docs](https://docs.medusajs.com/learn/installation#get-started) to learn more about our system requirements.
+- Node.js 20+
+- PostgreSQL (for production)
+- yarn or npm
 
-## What is Medusa
+### Installation
 
-Medusa is a set of commerce modules and tools that allow you to build rich, reliable, and performant commerce applications without reinventing core commerce logic. The modules can be customized and used to build advanced ecommerce stores, marketplaces, or any product that needs foundational commerce primitives. All modules are open-source and freely available on npm.
+```bash
+cd melodi-admin
+yarn install
+```
 
-Learn more about [Medusa’s architecture](https://docs.medusajs.com/learn/introduction/architecture) and [commerce modules](https://docs.medusajs.com/learn/fundamentals/modules/commerce-modules) in the Docs.
+### Development
 
-## Build with AI Agents
+```bash
+# Start development server
+yarn dev
 
-### Claude Code Plugin
+# Seed database with sample data
+yarn seed
 
-If you use AI agents like Claude Code, check out the [medusa-dev Claude Code plugin](https://github.com/medusajs/medusa-claude-plugins).
+# Run tests
+yarn test:unit
+yarn test:integration:http
+```
 
-### Other Agents
+### Production
 
-If you use AI agents other than Claude Code, copy the [skills directory](https://github.com/medusajs/medusa-claude-plugins/tree/main/plugins/medusa-dev/skills) into your agent's relevant `skills` directory.
+```bash
+# Build the application
+yarn build
 
-### MCP Server
+# Start production server
+yarn start
+```
 
-You can also add the MCP server `https://docs.medusajs.com/mcp` to your AI agents to answer questions related to Medusa. The `medusa-dev` Claude Code plugin includes this MCP server by default.
+## Project Structure
 
-## Community & Contributions
+```
+src/
+├── admin/           # Admin dashboard customizations
+├── api/             # API route definitions
+│   ├── admin/       # Admin API endpoints
+│   ├── store/       # Storefront API endpoints
+│   └── vendors/     # Vendor-specific endpoints
+├── jobs/            # Background job definitions
+├── links/           # Data model relationships
+├── modules/         # Custom business logic
+│   └── marketplace/ # Music marketplace functionality
+├── scripts/         # Utility scripts and seeders
+├── subscribers/     # Event handlers
+└── workflows/       # Business process flows
+```
 
-The community and core team are available in [GitHub Discussions](https://github.com/medusajs/medusa/discussions), where you can ask for support, discuss roadmap, and share ideas.
+## API Endpoints
 
-Join our [Discord server](https://discord.com/invite/medusajs) to meet other community members.
+The backend provides several API groups:
 
-## Other channels
+- **Store API** (`/store/*`): Customer-facing e-commerce endpoints
+- **Admin API** (`/admin/*`): Management and analytics endpoints
+- **Vendor API** (`/vendors/*`): Marketplace vendor management
 
-- [GitHub Issues](https://github.com/medusajs/medusa/issues)
-- [Twitter](https://twitter.com/medusajs)
-- [LinkedIn](https://www.linkedin.com/company/medusajs)
-- [Medusa Blog](https://medusajs.com/blog/)
+## Environment Configuration
+
+Copy `.env.template` to `.env` and configure:
+
+```env
+DATABASE_URL=postgresql://username:password@localhost:5432/melodi_admin
+JWT_SECRET=your-jwt-secret
+COOKIE_SECRET=your-cookie-secret
+STORE_CORS=http://localhost:3000
+ADMIN_CORS=http://localhost:9000
+AUTH_CORS=http://localhost:3000
+```
+
+## Development Resources
+
+### Medusa.js Documentation
+
+- [Medusa v2 Documentation](https://docs.medusajs.com/learn/introduction) - Framework fundamentals
+- [Commerce Modules](https://docs.medusajs.com/learn/fundamentals/modules/commerce-modules) - Core e-commerce functionality
+- [Custom Modules](https://docs.medusajs.com/learn/customization/modules) - Building custom business logic
+- [Admin Development](https://docs.medusajs.com/learn/administration) - Admin dashboard customization
+
+### Related Repositories
+
+- [Melodi Frontend](../melodi) - Main music platform and marketing site
+
+### Support
+
+For Medusa-specific issues, visit:
+
+- [Medusa GitHub Discussions](https://github.com/medusajs/medusa/discussions)
+- [Medusa Discord Community](https://discord.com/invite/medusajs)
