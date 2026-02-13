@@ -22,10 +22,11 @@
     "test:unit": "TEST_TYPE=unit NODE_OPTIONS=--experimental-vm-modules jest --silent --runInBand --forceExit"
   },
   "dependencies": {
-    "@medusajs/admin-sdk": "2.13.1",
-    "@medusajs/cli": "2.13.1",
-    "@medusajs/framework": "2.13.1",
-    "@medusajs/medusa": "2.13.1"
+    "@medusajs/admin-sdk": "2.13.0",
+    "@medusajs/cli": "2.13.0",
+    "@medusajs/draft-order": "^2.13.0",
+    "@medusajs/framework": "2.13.0",
+    "@medusajs/medusa": "2.13.0"
   },
   "devDependencies": {
     "@medusajs/test-utils": "2.13.1",
@@ -46,6 +47,12 @@
   },
   "engines": {
     "node": ">=20"
+  },
+  "overrides": {
+    "@swc/core": "1.11.21"
+  },
+  "resolutions": {
+    "@swc/core": "1.11.21"
   },
   "packageManager": "yarn@4.12.0"
 }

@@ -2271,13 +2271,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@medusajs/admin-bundler@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/admin-bundler@npm:2.13.1"
+"@medusajs/admin-bundler@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/admin-bundler@npm:2.13.0"
   dependencies:
-    "@medusajs/admin-shared": "npm:2.13.1"
-    "@medusajs/admin-vite-plugin": "npm:2.13.1"
-    "@medusajs/dashboard": "npm:2.13.1"
+    "@medusajs/admin-shared": "npm:2.13.0"
+    "@medusajs/admin-vite-plugin": "npm:2.13.0"
+    "@medusajs/dashboard": "npm:2.13.0"
     "@vitejs/plugin-react": "npm:^4.2.1"
     autoprefixer: "npm:^10.4.19"
     compression: "npm:^1.8.0"
@@ -2288,35 +2288,35 @@ __metadata:
     postcss: "npm:^8.4.38"
     tailwindcss: "npm:^3.4.3"
     vite: "npm:^5.4.21"
-  checksum: 10c0/c85c7bed259f2320fc3ab119fa717adc82fbbafe4be10d509ed0a0bac5f34cb3bca5969cca20fcc800f394a4b142b1c7be71140b28730c7da1aa41abeee5cf40
+  checksum: 10c0/78f3b3dfdf89d0f14a0e1657394e3dbd3d821bab464749b535044921569fbf029be8db2545e921f05e38f01b487a75220665209abe755f88884bda5e3d82cfc0
   languageName: node
   linkType: hard
 
-"@medusajs/admin-sdk@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/admin-sdk@npm:2.13.1"
+"@medusajs/admin-sdk@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/admin-sdk@npm:2.13.0"
   dependencies:
-    "@medusajs/admin-shared": "npm:2.13.1"
+    "@medusajs/admin-shared": "npm:2.13.0"
     zod: "npm:3.25.76"
-  checksum: 10c0/2b28a26300f46f2506c155183ccee0cc2873c3ee1f2e6a4c2ee23e6a684c4aad52d3115a9e91f11984b6b65089e9e32db44f356edad5ef8c934ae39e5e151284
+  checksum: 10c0/9394d3cd53e9a4253725879423e2647a63b3407e4e1550bafaa205fcfecd3d839266c44c9189f2d7a66f870d126840f7fdab13560eb07f2efea054dbab0be607
   languageName: node
   linkType: hard
 
-"@medusajs/admin-shared@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/admin-shared@npm:2.13.1"
-  checksum: 10c0/4215b8ef54b7591beeb3fac04a03c0656ff840590229bc9891b5e6382c44686e3af1d854a0a857d3b917a1301db079a60fafee27e342dfbd3af3a1e2f782e7ee
+"@medusajs/admin-shared@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/admin-shared@npm:2.13.0"
+  checksum: 10c0/26adee36a14162b88dc6f2cbd8a7c329b379c8e45fb8cfa26fc522ffc3f76a8fcdef23a22fb346ed412b01a85a989c698b84369a9ab5b6dcf89e93ff9d8b5ded
   languageName: node
   linkType: hard
 
-"@medusajs/admin-vite-plugin@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/admin-vite-plugin@npm:2.13.1"
+"@medusajs/admin-vite-plugin@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/admin-vite-plugin@npm:2.13.0"
   dependencies:
     "@babel/parser": "npm:7.25.6"
     "@babel/traverse": "npm:7.25.6"
     "@babel/types": "npm:7.25.6"
-    "@medusajs/admin-shared": "npm:2.13.1"
+    "@medusajs/admin-shared": "npm:2.13.0"
     chokidar: "npm:^3.5.3"
     fdir: "npm:6.1.1"
     magic-string: "npm:0.30.5"
@@ -2324,149 +2324,149 @@ __metadata:
     picocolors: "npm:^1.1.0"
   peerDependencies:
     vite: ^5.4.21
-  checksum: 10c0/03cd1c3eb2e9eb1167300af91e45cac89c9f3f198f60d7c61a18e0876688292e8217f321ce819e8de34d20c6d7a055aeb839cf7411ba45a7fefd6f4a185b7c16
+  checksum: 10c0/dd4f4836c22c3a07f9abcbc7aa9fbee3f191c9d0e000f7ce4407ef6df57e65809333433fff62f1070f50948a2a701580daa1b1c1466bc1b19cd66dbff7c4bf39
   languageName: node
   linkType: hard
 
-"@medusajs/analytics-local@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/analytics-local@npm:2.13.1"
+"@medusajs/analytics-local@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/analytics-local@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/49306cb3a9857efd6045a8055daa9014e8b59acd1d4368a6297e25a1b45f721c72d277c00c8066c1300fb45c11d3a9d10ea670ab4183d2f625b526cc72d09290
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/c5aaa52e2fb8d1e554d1c7880b4870a901c1a7fbc91e7e14c249aaffd22e4543f5cc4315b8213109e08e2466f5977a196aa77d923245496fae80c7610196e523
   languageName: node
   linkType: hard
 
-"@medusajs/analytics-posthog@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/analytics-posthog@npm:2.13.1"
+"@medusajs/analytics-posthog@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/analytics-posthog@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
+    "@medusajs/framework": 2.13.0
     posthog-node: ^5.11.0
-  checksum: 10c0/d8e08a35ee13f19a23f3689e91a1e27e0365bac817d4b768e760dc6c42ed89f73c748ad7974911af70f821d33ab9738fc580393d5cb3c5673e7845df0f5b8f1b
+  checksum: 10c0/65a5700d30bd010a482aa0bfbaf92ae4434e2cb9e3b00886228401c9b452b4a3f68c44e0941f10d7e08f2e2bda40cf9cf9e37a828b94f23e72e7ce34f17c0484
   languageName: node
   linkType: hard
 
-"@medusajs/analytics@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/analytics@npm:2.13.1"
+"@medusajs/analytics@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/analytics@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/a8df977f58794703f8c55ceffc5683585cf9bef8eee7016d94892b0ff3104658f93b4884f5a3d576deb09276812c3bca814de88812864b7064c143052de28e9c
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/e9f24aa9b456ee3c829fd9790edfed10f67ad2074952ed0ea24f7fe1faa933e884ec1151f6cb60735dd0d74744532bf65e9598f756d294da97d406fdd0777a4d
   languageName: node
   linkType: hard
 
-"@medusajs/api-key@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/api-key@npm:2.13.1"
+"@medusajs/api-key@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/api-key@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/a849e8b55f371955ac3b78d4c70c11c3d7242033b2ec8ce775b9b95a9bbaec5ed227aeb86cc474451ca60972dca75695a4cf12f7700ec9b4f15f8a8cf6c8a741
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/d2c6f56af475b506a38ed4edcf39cf8124c55dcf29ca4ebab7725007d82424e63db64fa4c24888cb097ff8ee2bb7d04da6aafff55bf1946df83518f167919b22
   languageName: node
   linkType: hard
 
-"@medusajs/auth-emailpass@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/auth-emailpass@npm:2.13.1"
+"@medusajs/auth-emailpass@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/auth-emailpass@npm:2.13.0"
   dependencies:
     scrypt-kdf: "npm:^2.0.1"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/474820d323df793ba0a4e43b13e50ffefb42d07d154df02374c59ee8999487ff06b2fd71ad4a2bee304c49f4d28f9079480823ac67b53ac6acbf293d2971cc53
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/940ccec9f9d1b81dae3561bbc978427b08e5c8ae3071d08a68c83c2c700b3aabd182e952a41701fc8f2b793890c0a531f38e517d211e662745d4bc81cb7e3f93
   languageName: node
   linkType: hard
 
-"@medusajs/auth-github@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/auth-github@npm:2.13.1"
+"@medusajs/auth-github@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/auth-github@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/81a0a46f4032103982c539df386c457bb58fd96e212831feb6e33f3dc0b9ec2d49eab1691180c6c3524bc06acf3ae7113ecbdae47a108edac34d404e9db0e55a
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/f71dd3d1c9ad7d66f99f43d46591be6e6329f3dc68a4dda2df9873cddba3251f2b5a922d4461865e4130b26d576cba4d979ab87e1879e74f5690551e6930fa97
   languageName: node
   linkType: hard
 
-"@medusajs/auth-google@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/auth-google@npm:2.13.1"
+"@medusajs/auth-google@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/auth-google@npm:2.13.0"
   dependencies:
     jsonwebtoken: "npm:^9.0.2"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/47890ffd170ff80726a931b9c7f823f98e8d73ba6a20155485903366523e4e6f77a920a9c2b2625c8889cbcb1d75b17f1a8cc32fabf6188a876ca704c9098360
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/9b76a12656903671a4c14a13214b01e8c74e6bcd6d492d9fa78f66c515299a6dd574f196fbf73f1c9d2a00cf717d87cbf398aa10ee34f7b818bf2b8c08d8dc58
   languageName: node
   linkType: hard
 
-"@medusajs/auth@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/auth@npm:2.13.1"
+"@medusajs/auth@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/auth@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/49b026fb96afd95138fc294caabd6f464802d01ba6134e2fcd6e4a635fa10396246208ef565ba7eb8a2cac596c7297cfbb3ee8618facf7bd9396d4bb04d32f9e
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/c5e61aee689e6a35fe2a9aad0cdbdca3fbaa71bac78531ae84a2c8f540a09133db3c93310645742efb3988a7aa6d482cf4e25d3b058948b75e3f54e45b5b0212
   languageName: node
   linkType: hard
 
-"@medusajs/cache-inmemory@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/cache-inmemory@npm:2.13.1"
+"@medusajs/cache-inmemory@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/cache-inmemory@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/375acb277bdd126df2728ee232fbda094ec67c7a20f28d3fff0c7271ae127ff81d538708e7447ad04cc330023017533f4c0004b1329b3dc1053ef342370705e6
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/d37c4d01edeaf770df9fccc591fa33747dfced68a1226fa327219bb1f4aa7f9d2e2b44f3ac77e78efbdd7bccca2c1bbd5371569eb56cb845ae13b3f4d6e482a2
   languageName: node
   linkType: hard
 
-"@medusajs/cache-redis@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/cache-redis@npm:2.13.1"
+"@medusajs/cache-redis@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/cache-redis@npm:2.13.0"
   dependencies:
     ioredis: "npm:^5.4.1"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/2494259abbd6802944932ef556fb6cc6679ed6f3f3a51b3189dcd3613c2972c2ccf9d6a789ca1180d235f97d5439248be6fbfd79add2fe552aeb181000c75698
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/e6ab7b07eb3c00ba0294b9c45ed1f3e9c4921ae8b12dc6959ec95389e3e17d950d032a9cd833973bb07fcab44b53c29cd294411ad72fee9b9d95a9a4d6d418e3
   languageName: node
   linkType: hard
 
-"@medusajs/caching-redis@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/caching-redis@npm:2.13.1"
+"@medusajs/caching-redis@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/caching-redis@npm:2.13.0"
   dependencies:
     ioredis: "npm:^5.4.1"
     xxhash-wasm: "npm:^1.1.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/c0d2aa51d619afa86969f05acf9317653dc5afa1ddf30d8575264f26ae26f7447b88fb3bc4b8bcdf890c069a856f61279533514653277cf9879bc0ac6e133b41
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/7762d2e33a682616833dc5614a5af0d32d88195fca61e1176df0febecb29953ef39e3c4efd0a9ac4e313b7870081be047ff5c63a180ab301267349fd2c945207
   languageName: node
   linkType: hard
 
-"@medusajs/caching@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/caching@npm:2.13.1"
+"@medusajs/caching@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/caching@npm:2.13.0"
   dependencies:
     fast-json-stable-stringify: "npm:^2.1.0"
     node-cache: "npm:^5.1.2"
     xxhash-wasm: "npm:^1.1.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
+    "@medusajs/framework": 2.13.0
     awilix: ^8.0.1
-  checksum: 10c0/8f1f2eb37f1068838980dc2118bd658ea4d42ec794a1cdc7ccf1ede24b40819653873d252b58d57b6314dae91af8a852597d301d8597227c5af7303c9ae6bd94
+  checksum: 10c0/32fca67a4f6727390669b73518ed2bc0a41e92cbcad5ce29e3ff58e626f36ce6bef985ac5b805421eb3252e011ed503f56add7c91c5a135274f297fa8cd5c031
   languageName: node
   linkType: hard
 
-"@medusajs/cart@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/cart@npm:2.13.1"
+"@medusajs/cart@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/cart@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/39698c092dbb20a0a0f16b7f5a3ab3dbf478882778715686ad226cf79f1f060dde68e0854ea8ddad496514889a93333fa9aed760bafa92d4179ce0f98777f012
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/ca4aed5e1ebda62a5266bcbafac5d660e75e201f99cf459e39e824095705039788eea6f1b7ecc9905d4bb91bb8832264e88924b0f8950f11c053405e4457e7d2
   languageName: node
   linkType: hard
 
-"@medusajs/cli@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/cli@npm:2.13.1"
+"@medusajs/cli@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/cli@npm:2.13.0"
   dependencies:
-    "@medusajs/deps": "npm:2.13.1"
-    "@medusajs/telemetry": "npm:2.13.1"
-    "@medusajs/utils": "npm:2.13.1"
+    "@medusajs/deps": "npm:2.13.0"
+    "@medusajs/telemetry": "npm:2.13.0"
+    "@medusajs/utils": "npm:2.13.0"
     "@types/express": "npm:^4.17.21"
     chalk: "npm:^4.1.2"
     configstore: "npm:^5.0.1"
@@ -2490,43 +2490,43 @@ __metadata:
     yargs: "npm:^17.7.2"
   bin:
     medusa: cli.js
-  checksum: 10c0/1ec0a340bb909c87e18de07d5ea09c1bd3e86c680566e5e8757d89211d407a6689d1111bfd1ffef441cbb441ca5e976a77a7620e0061a6c69ee2b1742c885c38
+  checksum: 10c0/0d4a3527d9ad93ac171d417d2738d265b38d8ddc516c8b8bb8db196fa4aafc67c9424803bd7431130b0aadd3a9af0e7830dbb5b5d05453ea42ba20c2e1a2c824
   languageName: node
   linkType: hard
 
-"@medusajs/core-flows@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/core-flows@npm:2.13.1"
+"@medusajs/core-flows@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/core-flows@npm:2.13.0"
   dependencies:
     csv-parse: "npm:^5.6.0"
     json-2-csv: "npm:^5.5.4"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/c1433ba5f34948f27b32ffaf5266913e7b78410298740837e155534638a7f2bf9682bb5fe2ed1b2755d58cec477a38aeea7cae46f2ad1c20535ac0d601dcf929
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/86ea94972a98c210fbe5eee749d70ba72928d5502106c16a39a089be3ccef454b130901d3045a365df16558d2e2f32bdacc70dfc26c72745c7cd81e2c34b5b3f
   languageName: node
   linkType: hard
 
-"@medusajs/currency@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/currency@npm:2.13.1"
+"@medusajs/currency@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/currency@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/5abd0aa7c980d978ba4450251b789e824733a09567bbcbcc708116d7ad091ea6b4608e4fcbcc5bfab5142501322c375dd4feabab42eae66e0e7c8caddce55dce
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/b52973328209d7b5d73552ebfc6909811c7b18fdb37ae382f9b60111c312f8a5f6bb819e23c0c71889bd0f1c3e7805791d833d1b991b081294b4049c229345c1
   languageName: node
   linkType: hard
 
-"@medusajs/customer@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/customer@npm:2.13.1"
+"@medusajs/customer@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/customer@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/840623c56a35ce13b80fd26f422febd4ac97245902eb7aaf9aae05464f3f34492d9248d42c4d551bd65a47e3f683cfb594dbfb8d58f80f649deb3672834653be
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/cdc25b208c0516cb7079816e903351e616091e6bf1f3929f4b9089e7ed344aec7da402420cfa51f943fc1b7832d88bbe97d4b3bdbca2dd99b8b9d3a5b98a89cc
   languageName: node
   linkType: hard
 
-"@medusajs/dashboard@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/dashboard@npm:2.13.1"
+"@medusajs/dashboard@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/dashboard@npm:2.13.0"
   dependencies:
     "@ariakit/react": "npm:^0.4.15"
     "@babel/runtime": "npm:^7.26.10"
@@ -2535,10 +2535,10 @@ __metadata:
     "@dnd-kit/utilities": "npm:^3.2.2"
     "@hookform/error-message": "npm:^2.0.1"
     "@hookform/resolvers": "npm:3.4.2"
-    "@medusajs/admin-shared": "npm:2.13.1"
-    "@medusajs/icons": "npm:2.13.1"
-    "@medusajs/js-sdk": "npm:2.13.1"
-    "@medusajs/ui": "npm:4.1.1"
+    "@medusajs/admin-shared": "npm:2.13.0"
+    "@medusajs/icons": "npm:2.13.0"
+    "@medusajs/js-sdk": "npm:2.13.0"
+    "@medusajs/ui": "npm:4.1.0"
     "@radix-ui/react-dialog": "npm:1.1.4"
     "@radix-ui/react-dismissable-layer": "npm:1.1.4"
     "@tanstack/react-query": "npm:5.64.2"
@@ -2567,13 +2567,13 @@ __metadata:
     react-jwt: "npm:^1.2.0"
     react-router-dom: "npm:6.30.3"
     zod: "npm:3.25.76"
-  checksum: 10c0/ed8d0af1968c90bf350bddd0503942f003379629e4e3ea1a4dab385460712184b9a7d1bfe9b84edca0e205b4bef81ff77d21703df4c70531b341cc7bc2e5ec86
+  checksum: 10c0/3b3841d286e5b0d422ad50633b7142e223574922193de505f9da3a8e26e1d88f23e7b1f86c2dfb1419d5e4cbfdab4572b2598fb471b10f151347259e8ef46fb9
   languageName: node
   linkType: hard
 
-"@medusajs/deps@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/deps@npm:2.13.1"
+"@medusajs/deps@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/deps@npm:2.13.0"
   dependencies:
     "@mikro-orm/cli": "npm:6.4.16"
     "@mikro-orm/core": "npm:6.4.16"
@@ -2588,11 +2588,58 @@ __metadata:
     awilix: "npm:^8.0.1"
     pg: "npm:^8.16.3"
     zod: "npm:3.25.76"
-  checksum: 10c0/25aac23e9988409c1751fe5c314b7e603d03899f789949bba2c6150e8ae38288a584e3b7744be13d8199224243c7f3962134b7089b658959b7579e0338b1bcc0
+  checksum: 10c0/ffd8838f27ed65cd37b25f8bf5d593dd772085cc7bdba41f3f85ea3c138aea73fb233e65750beea581d3a521afbc2e54104ffe4a949f3267362b1ec83bdbb173
   languageName: node
   linkType: hard
 
-"@medusajs/draft-order@npm:2.13.1":
+"@medusajs/draft-order@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/draft-order@npm:2.13.0"
+  dependencies:
+    "@ariakit/react": "npm:^0.4.15"
+    "@babel/runtime": "npm:^7.26.10"
+    "@hookform/resolvers": "npm:3.4.2"
+    "@medusajs/js-sdk": "npm:2.13.0"
+    "@tanstack/react-query": "npm:5.64.2"
+    "@uiw/react-json-view": "npm:^2.0.0-alpha.17"
+    date-fns: "npm:^3.6.0"
+    lodash.debounce: "npm:^4.0.8"
+    lodash.isequal: "npm:^4.5.0"
+    match-sorter: "npm:^6.3.4"
+    radix-ui: "npm:1.1.2"
+    react-hook-form: "npm:7.49.1"
+  peerDependencies:
+    "@medusajs/admin-sdk": 2.13.0
+    "@medusajs/cli": 2.13.0
+    "@medusajs/framework": 2.13.0
+    "@medusajs/icons": 2.13.0
+    "@medusajs/test-utils": 2.13.0
+    "@medusajs/ui": 4.1.0
+    react: ^18.3.1
+    react-dom: ^18.3.1
+    react-router-dom: 6.30.3
+  peerDependenciesMeta:
+    "@medusajs/admin-sdk":
+      optional: true
+    "@medusajs/cli":
+      optional: true
+    "@medusajs/icons":
+      optional: true
+    "@medusajs/test-utils":
+      optional: true
+    "@medusajs/ui":
+      optional: true
+    react:
+      optional: true
+    react-dom:
+      optional: true
+    react-router-dom:
+      optional: true
+  checksum: 10c0/456377b12f628115cd085fb0784060b64bc55aa1e4c5b32073dfe30a4a58f7e56668ef642dbbbc83887b397e4183bde3a623b27f34f45e0ac77788b1e4c4b60a
+  languageName: node
+  linkType: hard
+
+"@medusajs/draft-order@npm:^2.13.0":
   version: 2.13.1
   resolution: "@medusajs/draft-order@npm:2.13.1"
   dependencies:
@@ -2639,71 +2686,71 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@medusajs/event-bus-local@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/event-bus-local@npm:2.13.1"
+"@medusajs/event-bus-local@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/event-bus-local@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/33f8f4004774df679d60f783c1089d29e439b14bb8612da2f800057887f097aea18ed58f8fc87275cbd6d95c1445d838a0b9459ac2b047524560fb6091014ccc
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/5b9804d33de66f90747a7dab494d1ab08cad85628b2130f90c5e822e43cffecfd404bca0f8e02223843539dd849f598664bbcba6e1d6c32a76da5f7164ad8b2a
   languageName: node
   linkType: hard
 
-"@medusajs/event-bus-redis@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/event-bus-redis@npm:2.13.1"
+"@medusajs/event-bus-redis@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/event-bus-redis@npm:2.13.0"
   dependencies:
     bullmq: "npm:5.13.0"
     ioredis: "npm:^5.4.1"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/80ebfb8bffbb1184fa360cac52754b935d26a92b23523c2aead665924be63d393b104611a44516bbc5615cbb5dd2c26cabebcd564e5b9679a831ad5fbf0b4ef0
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/0070464db462933111d8ed7d40f77882d853ae6f5824d9f79192d0c857bf6815c82aa33cd2ed4bcb42731e6e4cf51500251c31a58efbf06af8b7f3c2c096ab42
   languageName: node
   linkType: hard
 
-"@medusajs/file-local@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/file-local@npm:2.13.1"
+"@medusajs/file-local@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/file-local@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/e65f7e8fe93ad2df90a09c8be2eff64ac77a04b81489efcb5bf035b93eb9788dbdb27882659a9c02f7f554315cc539f1b2765717513d9b053b3727e102c9567b
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/56b570cb5917706402066f1f31c68dcaf5fde3b6a7dfd9589246cf97e101414d3e9d3257da57d16811c573e15c52eccff072a258f39f68e94a10ec63dd7b1f96
   languageName: node
   linkType: hard
 
-"@medusajs/file-s3@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/file-s3@npm:2.13.1"
+"@medusajs/file-s3@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/file-s3@npm:2.13.0"
   dependencies:
     "@aws-sdk/client-s3": "npm:^3.556.0"
     "@aws-sdk/lib-storage": "npm:^3.556.0"
     "@aws-sdk/s3-request-presigner": "npm:^3.556.0"
     ulid: "npm:^2.3.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/09afab0da568b71b23bc2f1852782089fe57f18c5a93cab44f79e427f30c88c72d6661b28833be141c3f0072ff22999a01556615a50b9778dbcab5fcbc522ccc
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/cd5d518041de98d3ffb010c7dca73100415243d7ae0b143da992e03b560ccd9c6f6ce86378e921883ef83a3c903bf956d8c9daec111116dfbe9813dfce21e384
   languageName: node
   linkType: hard
 
-"@medusajs/file@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/file@npm:2.13.1"
+"@medusajs/file@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/file@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/93dbe0f7d16d62c5ef97582bc099d9e3324bae6dd7e3a12315f2057c9d1b806ac35561811e5e0f49c2f7908679e5bc3e1caa1a76ffa0eddc9bb16d5ed0d58b99
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/b8f5ec5acceccc1410dc53db3bc9c6b570d9cac10431fa629859ba249959f41f2dc26d719b25cf8c88431cbfc31863d5ef598ea21c326ae44c5f07604ba686ca
   languageName: node
   linkType: hard
 
-"@medusajs/framework@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/framework@npm:2.13.1"
+"@medusajs/framework@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/framework@npm:2.13.0"
   dependencies:
     "@jercle/yargonaut": "npm:^1.1.5"
-    "@medusajs/deps": "npm:2.13.1"
-    "@medusajs/modules-sdk": "npm:2.13.1"
-    "@medusajs/orchestration": "npm:2.13.1"
-    "@medusajs/telemetry": "npm:2.13.1"
-    "@medusajs/types": "npm:2.13.1"
-    "@medusajs/utils": "npm:2.13.1"
-    "@medusajs/workflows-sdk": "npm:2.13.1"
+    "@medusajs/deps": "npm:2.13.0"
+    "@medusajs/modules-sdk": "npm:2.13.0"
+    "@medusajs/orchestration": "npm:2.13.0"
+    "@medusajs/telemetry": "npm:2.13.0"
+    "@medusajs/types": "npm:2.13.0"
+    "@medusajs/utils": "npm:2.13.0"
+    "@medusajs/workflows-sdk": "npm:2.13.0"
     "@types/express": "npm:^4.17.21"
     chokidar: "npm:^4.0.3"
     compression: "npm:^1.8.1"
@@ -2721,7 +2768,7 @@ __metadata:
     zod-validation-error: "npm:3.5.1"
   peerDependencies:
     "@aws-sdk/client-dynamodb": ^3.218.0
-    "@medusajs/cli": 2.13.1
+    "@medusajs/cli": 2.13.0
     connect-dynamodb: ^3.0.5
     ioredis: ^5.4.1
   peerDependenciesMeta:
@@ -2735,52 +2782,62 @@ __metadata:
       optional: true
   bin:
     medusa-mikro-orm: dist/mikro-orm-cli/bin.js
-  checksum: 10c0/77c653e91141851c6ad1c5df16e7801e4ba453d3d55719cff2ca785c9fc595bfbdafb897f768d0cabfcc3c1d89e172dfac13973d9d4c2c026ee1d1c6c88cee27
+  checksum: 10c0/91b0437386388baf95c44d66b8916b046bf756989fc5afcaddb98dc02107612ce980122eb159885c1643cf7618faacc3e1a4cfb251e0deb1e5c1764fbf99d7c8
   languageName: node
   linkType: hard
 
-"@medusajs/fulfillment-manual@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/fulfillment-manual@npm:2.13.1"
+"@medusajs/fulfillment-manual@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/fulfillment-manual@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/956d3cfb4a82361af9edbb0e4cb19de5d62a8a61adbae11c4866f1deef58c84a5988b70e76949623ef9cbe5670a921d55a663e729dc00d347ce0c767341b708b
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/b5b6950667397ea01c828f152b2ed4fae24828cff57151346d45ddef0135f3f2c6cb493f8151e87e1eee82a11ebc6bf0cf76083fab031351e8da8ad4dcd8afa7
   languageName: node
   linkType: hard
 
-"@medusajs/fulfillment@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/fulfillment@npm:2.13.1"
+"@medusajs/fulfillment@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/fulfillment@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/a3e123bb7ce0c9cdade467a8bdfa817c8cee918a1f923dd102ebf10629720aefab84084e82c75c2193573ff37962ae95ff2ea3acc49137c3f1f0af3a9c2c7be7
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/eaabeb6ac646acd3b50648d8ac671fcdc0027bbb71ddc51a0512b1e603af7042cef7910ea7fda47133b2adf5d890124b3420a7f2415831d5c54f5a5ce3d9dc77
   languageName: node
   linkType: hard
 
-"@medusajs/icons@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/icons@npm:2.13.1"
+"@medusajs/icons@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/icons@npm:2.13.0"
   peerDependencies:
     react: ^18.3.1
-  checksum: 10c0/5d66b4ebd5faf6ac2044970173955e73793e9a653f9f8a027914f0141bbcb7a2d98a528ded55b146ced1ee38131d4f2f172d38c80d51ec32bf81def0ac9600d0
+  checksum: 10c0/43c1e27f85cb1fbfd339ddb9e1f30acd4ebed8af7c1f8d4dc37494edc9a02ce936142ca63ee19a1e5822e776d3872c0f0d8892947f993bbceb9defea811ff9a9
   languageName: node
   linkType: hard
 
-"@medusajs/index@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/index@npm:2.13.1"
+"@medusajs/index@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/index@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/7771734e7e077ddf2c794ebb06b2b237813a146c398b83a6a9d94daee076a467641b4c90ad72f7c51f61afcac9bc9046f15f9d1323ef466c902a8612bcd026f2
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/846b7512b4ece61dbace57b08fadf606d18b014de73d93b1f1bd6d9e28468030fa23eb15c73995d17baa226c87b3ce68d29023e004e1ddf22edeac44e19a04ab
   languageName: node
   linkType: hard
 
-"@medusajs/inventory@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/inventory@npm:2.13.1"
+"@medusajs/inventory@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/inventory@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/b75acad722de6cc6c43c2f96f784df7a76efc6fa96a6928fe62e12af1e689dc6a7ab3d1bee1b4b270e1ca415366218f999502b6811a4b422b9c0bc8595a5574a
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/4d4b407113f6a619c30119a473fb6205dee1d905b76f4ac968e0db3e8392ce7295af64f0752f06121a628fd1a239fd2743c0dc7b41cb80ddd12adb15bb56bc0b
+  languageName: node
+  linkType: hard
+
+"@medusajs/js-sdk@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/js-sdk@npm:2.13.0"
+  dependencies:
+    fetch-event-stream: "npm:^0.1.5"
+    qs: "npm:^6.12.1"
+  checksum: 10c0/f0680727554f6737a93a686cd4584ec484aca593c66a4a02c4e3cc5b676bbe5f69cd067b425de059961338a484968887c006ed5a765692cca613377fdef87670
   languageName: node
   linkType: hard
 
@@ -2794,101 +2851,101 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@medusajs/link-modules@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/link-modules@npm:2.13.1"
+"@medusajs/link-modules@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/link-modules@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/061738b3c9e786117d525adf0b6cc911080e83144f94ea98079d218814754d4754b3d61440a5a9526bfdcae264561af48e6e7f0b9057425c65ebce4f03e1a387
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/c5890c17eab44105f1be1ad19fbdef366b622ef07d54da593dc2352a9f6b388a5048677063f9beed1463f0020aad5bc35838838128d177b4e98be254f0690ba4
   languageName: node
   linkType: hard
 
-"@medusajs/locking-postgres@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/locking-postgres@npm:2.13.1"
+"@medusajs/locking-postgres@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/locking-postgres@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/3730e03c9033e76ff836496a8b103761b8fffd95c7c8f306e1002c7782c018727ce81de805209dedac645bf9602a973c0ba601b4d4833cf8c02ac7c8a883e4e2
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/e780414dd52e38892bd526f7f068f0a7835d535305897b2a10d2ed7e4124f4a92a8a6a825eeb3cc8fd279cf45b6e51b053e010ccccfc87e9273e97ab2d011b0e
   languageName: node
   linkType: hard
 
-"@medusajs/locking-redis@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/locking-redis@npm:2.13.1"
+"@medusajs/locking-redis@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/locking-redis@npm:2.13.0"
   dependencies:
     ioredis: "npm:^5.4.1"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/0515cfa473d838eaab7075eb88c43c047c0500dee861ad572920e777c2712cdb8b6201b490b221708f69d4a08e5c9109cd3af38c12a9be7ee574e891402b8ef7
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/e53d2d9588a0a95f00702fc41f4c80cf6865fbe969f89e074d758bc07093214e705ec51ba3e8c32421600a9552bd21e43c02193b7e99eee1dfb736a64d2d4fe7
   languageName: node
   linkType: hard
 
-"@medusajs/locking@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/locking@npm:2.13.1"
+"@medusajs/locking@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/locking@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/363be1169d7021d3170bab9ab401764904a9c1cea0aedc031521994704859d7f557ed8dbe204d0841ff956e4ef2d659e0617f6da1d2fdd6c68bdd1b975ae97ba
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/41c8e642aee50946a635546dead76148e79a369bf727b945e5acd00fae6b2a5a3fbab91efbdede64723a67b787555e162e1f5e7279145803f2b3b1554008fbe5
   languageName: node
   linkType: hard
 
-"@medusajs/medusa@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/medusa@npm:2.13.1"
+"@medusajs/medusa@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/medusa@npm:2.13.0"
   dependencies:
     "@inquirer/checkbox": "npm:^2.3.11"
     "@inquirer/input": "npm:^2.2.9"
-    "@medusajs/admin-bundler": "npm:2.13.1"
-    "@medusajs/analytics": "npm:2.13.1"
-    "@medusajs/analytics-local": "npm:2.13.1"
-    "@medusajs/analytics-posthog": "npm:2.13.1"
-    "@medusajs/api-key": "npm:2.13.1"
-    "@medusajs/auth": "npm:2.13.1"
-    "@medusajs/auth-emailpass": "npm:2.13.1"
-    "@medusajs/auth-github": "npm:2.13.1"
-    "@medusajs/auth-google": "npm:2.13.1"
-    "@medusajs/cache-inmemory": "npm:2.13.1"
-    "@medusajs/cache-redis": "npm:2.13.1"
-    "@medusajs/caching": "npm:2.13.1"
-    "@medusajs/caching-redis": "npm:2.13.1"
-    "@medusajs/cart": "npm:2.13.1"
-    "@medusajs/core-flows": "npm:2.13.1"
-    "@medusajs/currency": "npm:2.13.1"
-    "@medusajs/customer": "npm:2.13.1"
-    "@medusajs/draft-order": "npm:2.13.1"
-    "@medusajs/event-bus-local": "npm:2.13.1"
-    "@medusajs/event-bus-redis": "npm:2.13.1"
-    "@medusajs/file": "npm:2.13.1"
-    "@medusajs/file-local": "npm:2.13.1"
-    "@medusajs/file-s3": "npm:2.13.1"
-    "@medusajs/fulfillment": "npm:2.13.1"
-    "@medusajs/fulfillment-manual": "npm:2.13.1"
-    "@medusajs/index": "npm:2.13.1"
-    "@medusajs/inventory": "npm:2.13.1"
-    "@medusajs/link-modules": "npm:2.13.1"
-    "@medusajs/locking": "npm:2.13.1"
-    "@medusajs/locking-postgres": "npm:2.13.1"
-    "@medusajs/locking-redis": "npm:2.13.1"
-    "@medusajs/notification": "npm:2.13.1"
-    "@medusajs/notification-local": "npm:2.13.1"
-    "@medusajs/notification-sendgrid": "npm:2.13.1"
-    "@medusajs/order": "npm:2.13.1"
-    "@medusajs/payment": "npm:2.13.1"
-    "@medusajs/payment-stripe": "npm:2.13.1"
-    "@medusajs/pricing": "npm:2.13.1"
-    "@medusajs/product": "npm:2.13.1"
-    "@medusajs/promotion": "npm:2.13.1"
-    "@medusajs/region": "npm:2.13.1"
-    "@medusajs/sales-channel": "npm:2.13.1"
-    "@medusajs/settings": "npm:2.13.1"
-    "@medusajs/stock-location": "npm:2.13.1"
-    "@medusajs/store": "npm:2.13.1"
-    "@medusajs/tax": "npm:2.13.1"
-    "@medusajs/telemetry": "npm:2.13.1"
-    "@medusajs/translation": "npm:2.13.1"
-    "@medusajs/user": "npm:2.13.1"
-    "@medusajs/workflow-engine-inmemory": "npm:2.13.1"
-    "@medusajs/workflow-engine-redis": "npm:2.13.1"
+    "@medusajs/admin-bundler": "npm:2.13.0"
+    "@medusajs/analytics": "npm:2.13.0"
+    "@medusajs/analytics-local": "npm:2.13.0"
+    "@medusajs/analytics-posthog": "npm:2.13.0"
+    "@medusajs/api-key": "npm:2.13.0"
+    "@medusajs/auth": "npm:2.13.0"
+    "@medusajs/auth-emailpass": "npm:2.13.0"
+    "@medusajs/auth-github": "npm:2.13.0"
+    "@medusajs/auth-google": "npm:2.13.0"
+    "@medusajs/cache-inmemory": "npm:2.13.0"
+    "@medusajs/cache-redis": "npm:2.13.0"
+    "@medusajs/caching": "npm:2.13.0"
+    "@medusajs/caching-redis": "npm:2.13.0"
+    "@medusajs/cart": "npm:2.13.0"
+    "@medusajs/core-flows": "npm:2.13.0"
+    "@medusajs/currency": "npm:2.13.0"
+    "@medusajs/customer": "npm:2.13.0"
+    "@medusajs/draft-order": "npm:2.13.0"
+    "@medusajs/event-bus-local": "npm:2.13.0"
+    "@medusajs/event-bus-redis": "npm:2.13.0"
+    "@medusajs/file": "npm:2.13.0"
+    "@medusajs/file-local": "npm:2.13.0"
+    "@medusajs/file-s3": "npm:2.13.0"
+    "@medusajs/fulfillment": "npm:2.13.0"
+    "@medusajs/fulfillment-manual": "npm:2.13.0"
+    "@medusajs/index": "npm:2.13.0"
+    "@medusajs/inventory": "npm:2.13.0"
+    "@medusajs/link-modules": "npm:2.13.0"
+    "@medusajs/locking": "npm:2.13.0"
+    "@medusajs/locking-postgres": "npm:2.13.0"
+    "@medusajs/locking-redis": "npm:2.13.0"
+    "@medusajs/notification": "npm:2.13.0"
+    "@medusajs/notification-local": "npm:2.13.0"
+    "@medusajs/notification-sendgrid": "npm:2.13.0"
+    "@medusajs/order": "npm:2.13.0"
+    "@medusajs/payment": "npm:2.13.0"
+    "@medusajs/payment-stripe": "npm:2.13.0"
+    "@medusajs/pricing": "npm:2.13.0"
+    "@medusajs/product": "npm:2.13.0"
+    "@medusajs/promotion": "npm:2.13.0"
+    "@medusajs/region": "npm:2.13.0"
+    "@medusajs/sales-channel": "npm:2.13.0"
+    "@medusajs/settings": "npm:2.13.0"
+    "@medusajs/stock-location": "npm:2.13.0"
+    "@medusajs/store": "npm:2.13.0"
+    "@medusajs/tax": "npm:2.13.0"
+    "@medusajs/telemetry": "npm:2.13.0"
+    "@medusajs/translation": "npm:2.13.0"
+    "@medusajs/user": "npm:2.13.0"
+    "@medusajs/workflow-engine-inmemory": "npm:2.13.0"
+    "@medusajs/workflow-engine-redis": "npm:2.13.0"
     boxen: "npm:^5.0.1"
     chalk: "npm:^4.1.2"
     chokidar: "npm:^4.0.3"
@@ -2903,7 +2960,7 @@ __metadata:
     slugify: "npm:^1.6.6"
     uuid: "npm:^9.0.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
+    "@medusajs/framework": 2.13.0
     "@swc/core": ^1.7.28
     posthog-node: ^5.11.0
     react-dom: ^18.3.1
@@ -2917,176 +2974,176 @@ __metadata:
       optional: true
     yalc:
       optional: true
-  checksum: 10c0/5f43d82803f79e2c36ea93e8d20578d2fe5fced08d9d33420fc0037bce2e8596641dde5eaf14f4223555df3db592e70ea9be93c90ff07885067c143774c539de
+  checksum: 10c0/b39db5ef3ef2a88c8e665c9c5ed27a49b943b1d40d05abb66bc45ce1e30eea5fb2fa307ad49be88a1f46d06154594de282c61d7ace737030de7696577fe691eb
   languageName: node
   linkType: hard
 
-"@medusajs/modules-sdk@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/modules-sdk@npm:2.13.1"
+"@medusajs/modules-sdk@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/modules-sdk@npm:2.13.0"
   dependencies:
-    "@medusajs/deps": "npm:2.13.1"
-    "@medusajs/orchestration": "npm:2.13.1"
-    "@medusajs/utils": "npm:2.13.1"
-  checksum: 10c0/d93f03f624426f97b82575a5b89ab97c2d1894f552a199c786d93a2afbe459c783fa8ff008439b8b302c3f90ff77272a4f275012d0b731dcdbbdf8bb8d14948f
+    "@medusajs/deps": "npm:2.13.0"
+    "@medusajs/orchestration": "npm:2.13.0"
+    "@medusajs/utils": "npm:2.13.0"
+  checksum: 10c0/666ebc55a8f7eafab58d6439f3f6c7b753471c2e32f35348414da0c0a068df70e381e397b432b5ca4a0defca176ce87983d6aa8058680559328cf0be98dc56d9
   languageName: node
   linkType: hard
 
-"@medusajs/notification-local@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/notification-local@npm:2.13.1"
+"@medusajs/notification-local@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/notification-local@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/4076002d07f405ad4556683798279ce59f9b332a4e9e9af7a0cccd4321920d8c1b7f770d15267619fca47cd5de92ecbd84cce7027a375f8e02110f05a9ed5341
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/f9aee0b17771506da1252b4f87bce71512b550b304eef2c82e896656100ae119c30bf9a0a23d26874c9baf9049ad0f596396eef3f084194bd19e4ad1ea56660f
   languageName: node
   linkType: hard
 
-"@medusajs/notification-sendgrid@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/notification-sendgrid@npm:2.13.1"
+"@medusajs/notification-sendgrid@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/notification-sendgrid@npm:2.13.0"
   dependencies:
     "@sendgrid/mail": "npm:^8.1.6"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/b2be8c809e6fe27ba4a1d5b9a72d72c0631fc7b47e294ff798b15cf39dcaa9922c9491b760493e5f0768af89408dd9c07bf3869b22b8487f1aa95e5d865df6fe
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/d13534681184a4431b8e10b75c374d0037be39099715726834637dadc9660dc85d4b25efbae7b0de55675d233b829be5a7f8a817c82b8cad0bdb2c947be1e8e2
   languageName: node
   linkType: hard
 
-"@medusajs/notification@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/notification@npm:2.13.1"
+"@medusajs/notification@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/notification@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/cdef273c216555110a24bc9a7015be87a79f9fcacc5280f118269707d135a45e1d005b8874609fb007d0ca6846f6054167dbf1b3c8ac1eb4165f74980e0d5300
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/c256ec2bce571a082ecb5c9255516da3ab02b136882ee664ee26c161b79e6e018bc6902467796bcc69b7031280da4ae342afb740c3746afc66028ad2c6c55f1b
   languageName: node
   linkType: hard
 
-"@medusajs/orchestration@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/orchestration@npm:2.13.1"
+"@medusajs/orchestration@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/orchestration@npm:2.13.0"
   dependencies:
-    "@medusajs/deps": "npm:2.13.1"
-    "@medusajs/utils": "npm:2.13.1"
+    "@medusajs/deps": "npm:2.13.0"
+    "@medusajs/utils": "npm:2.13.0"
     ulid: "npm:^2.3.0"
-  checksum: 10c0/da402722a5510939e14da7d798e16dd924b46175daf1406a1410708dbb927f8ec98127a23156102beb46a33ef9e6145caceb0dc9dad30355089b8246b7f661c4
+  checksum: 10c0/1317cc2ac084f9e1444b27c7287f007659a971e8a086f4f16ec09caf24626d7abf5cfa7792621a482181269b3094c23f62933bca2ad990cd7a5d6173b8609e33
   languageName: node
   linkType: hard
 
-"@medusajs/order@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/order@npm:2.13.1"
+"@medusajs/order@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/order@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/6277b0604a6bea6d27c8ae945d607e3182da628487d570559b5e827195e093238e0fa2f21905772ffa79661a177f80b19f5a6f989963a20720521e4919cbbc32
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/d88dc1a41916debeaf4145e891ccded13393bf17d5b477cc69efb4b539dfb1751bc3105f9828f0e1aeec58b6dd3171a29252d98fb11fbce9b9489b9cca27a2d5
   languageName: node
   linkType: hard
 
-"@medusajs/payment-stripe@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/payment-stripe@npm:2.13.1"
+"@medusajs/payment-stripe@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/payment-stripe@npm:2.13.0"
   dependencies:
     stripe: "npm:^15.5.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/4f3cafd8c791b597bc2e01344477adab79bcb69051dd4116d8b8fa006eb32902c9a6edbc74aefeb396d6209c39a2f5764b6287565ffb007eed20ff9678ca8bf0
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/d9a076ad7fdca66f6ce33ce84592cee4405c0ed485927cbe3d9d4d91ea44f83672559ea1b888108a7877ffdccd2425228b34b1d17b2770f883ddbd466fceb0d8
   languageName: node
   linkType: hard
 
-"@medusajs/payment@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/payment@npm:2.13.1"
+"@medusajs/payment@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/payment@npm:2.13.0"
   dependencies:
     stripe: "npm:19.1.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/64a088b48499ec355e98afa8f2ba414491878eb7a517fb2166b9759a588b5761a9559de7e70a5242e4291e6733afb787a0922deaff0790aae4cb16780479ceca
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/f2d1e97dd81c295a9e8b2d95dff134faacf032b571a2c583c4022d45447d6095583c04e0f41ea6c4a4e743bfab77f1337cb6a93ae044487dcfefb37f049efaf8
   languageName: node
   linkType: hard
 
-"@medusajs/pricing@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/pricing@npm:2.13.1"
+"@medusajs/pricing@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/pricing@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/6282b580f1c905e634a857309c4071f8b8f49719ac4719f26767156c50e9e70313a336191bf2c78177f728968a8e6f873c51992597566c9d67721d91903a447c
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/90456096c321829d87ce6dae96ea53e9a5f676d9899e3101bb7228559577f273ca93622ff5a5c3a9fc918bef7b00bdb1e8ca05c0b7bb2b9d47a6b611d5262e38
   languageName: node
   linkType: hard
 
-"@medusajs/product@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/product@npm:2.13.1"
+"@medusajs/product@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/product@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/811e9f22fca7ba3f3c9c26cf5dbe63cc21bf66e4f1fa108eca2952b0990a43612f7a837e905ae46be31089898b03eeaaa826c0db09c00669adaff8fe8f1636a6
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/0c1c2e9d974aee6273a1b1ce8534a5afb8cab28bc6eb193528773d6b39bc1e62a9b6f2e484c2827c8be74c467f957e6e07796d0c7784a6aa46941804a7c98c1f
   languageName: node
   linkType: hard
 
-"@medusajs/promotion@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/promotion@npm:2.13.1"
+"@medusajs/promotion@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/promotion@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/6767278b8d8a008b863849abaed0ed14802d68259ee9594607f7e64a0c78ac0c347dcb3c0a85913f3290444812f9190753e6bb5e9cdc86d9436a00e432e1de3f
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/c77e47ee0ddd147b8a54acaa82e99cdd429b36933ae8838670845eaf60ba1d0965ad955ffe1f2706d13c768eddf80258e67fa219c6d66d7f7a737009bc703c81
   languageName: node
   linkType: hard
 
-"@medusajs/region@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/region@npm:2.13.1"
+"@medusajs/region@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/region@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/275dd5505c240b1f8de187a7d7525500fc5e8ec6a167516db4aadc945304a97900601bd20dc5091be91e2f7bd112f4f1b95ca34057849c66a595d3ef5d8826f3
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/68618738848b5a7d3b51202d874e5f2836fa9cd27103e5d19d81f0dbe63299e7002c25356f360baceb41b25206d15a40900e1b705a45e6b48e5197fbe38a124e
   languageName: node
   linkType: hard
 
-"@medusajs/sales-channel@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/sales-channel@npm:2.13.1"
+"@medusajs/sales-channel@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/sales-channel@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/555a09557ca04a7bf39ee75f722449edaeafe426bdcfcb50673e65bb5efd490d0c11153056405ed1ff0fedcf5edcd9ee37e96e745d75c3e52d885f5f89ef1855
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/28433f92dd8ccb310b2ebebb782706ee50c3f8dba3258f9ae2ee2ea9d8fb0b336983cb4fb5e4b384e4f74239628e02fe4d916af557cf380afa7c36fa655d9fc4
   languageName: node
   linkType: hard
 
-"@medusajs/settings@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/settings@npm:2.13.1"
+"@medusajs/settings@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/settings@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/788c67afbb7529810c96812c1d2a394bc71cd669c785ec8efd94f969a7b173b8eacfb2ce8f8c4a5ed23190e5daf50dc34e034e7df8c55962c54dab278c7da942
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/69cfa26015ef441c1e662fbb7845bfdefe5c1d0a579252817fda6f42713e1084ea288d9ae6c004db15b5ebceb93d2e63e6f20b3cfa48ceaf5f7b41e6cb857de1
   languageName: node
   linkType: hard
 
-"@medusajs/stock-location@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/stock-location@npm:2.13.1"
+"@medusajs/stock-location@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/stock-location@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/17da7616819359c2749446f00ed5f0851fa4416515756d052b87b92d3262e96a24e6c728e568c8f1ac2e74383ea552cfc2d171d6d0b5fc7645a009ddb11de39a
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/1c4fa323a2ca2d53091af6b9c360e3bb2612d37454d18c42d3e7a2777f1bd19572a2588ad4fab0a6a8601dfbcaaea6847bed8f3eb75c6c17dc844cf25d71f8ab
   languageName: node
   linkType: hard
 
-"@medusajs/store@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/store@npm:2.13.1"
+"@medusajs/store@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/store@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/ccc5f7c81dacdbc81c88d8a6f3348cb7e3776f26edd893c12d2b367db5946ae4d8aaaf9f2629b87d6397cb3215d445822c8e087ae3e9364cc2ac902734992e8c
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/adc41f54b7db2c7eec8e7c8c869426dfead94df38cb88bdcffa24f620627d76661df0ab00e891057c8c986235343c78e19994b1ac2f88d4e69d4d0e4647b6f37
   languageName: node
   linkType: hard
 
-"@medusajs/tax@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/tax@npm:2.13.1"
+"@medusajs/tax@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/tax@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/d83f61c4f786dec464aba73733a6161fc052a3d1af46e854ff1aea7bd9830270cf3cb07fd10453a7e16b971c804e3ca6e8f24b6de9460b3a6a42c3c38658358f
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/5e28cbdc2130f2d381a81d0d8fda6bd0bd263806b0f434e697d75b0dde1fe5b7408ed122c78711aaea759c3649cbfea4794e26b62068ed751aa43278fb109543
   languageName: node
   linkType: hard
 
-"@medusajs/telemetry@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/telemetry@npm:2.13.1"
+"@medusajs/telemetry@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/telemetry@npm:2.13.0"
   dependencies:
     "@babel/runtime": "npm:^7.26.10"
     axios: "npm:^1.13.1"
@@ -3097,7 +3154,7 @@ __metadata:
     is-docker: "npm:^2.2.1"
     remove-trailing-slash: "npm:^0.1.1"
     uuid: "npm:^9.0.0"
-  checksum: 10c0/4e14f7e938a53267adbf60ad8ee284b66616631e4aadd2b9f044236c6a6f1c06e1edf807c7b79c271774319413020898af2012af00e5f23b897bba845756192e
+  checksum: 10c0/3e2b2bb96163a26f2506491be91ce578f6eca13ad636f3a4e63054feb8d4b9ddf6e67c194cf9c1be2e0c44856f80f9c07b61365548eae88a89d8b53f12840636
   languageName: node
   linkType: hard
 
@@ -3123,18 +3180,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@medusajs/translation@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/translation@npm:2.13.1"
+"@medusajs/translation@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/translation@npm:2.13.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/bbb0070f17eec7582e7c7669bc640a0925e8515e41f94913daf2c0e2d986b2c683023d04d31f91ca916be9e767e83840c7e00f39c794efac972adda2657f1951
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/38baa02487f3f56f55d36bdbf038345654d85459f78ca85dca35d5dc729fa06eaad441d9464b37c8974418a894c8dc375db5f04a2505916d79c2cb569e57c218
   languageName: node
   linkType: hard
 
-"@medusajs/types@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/types@npm:2.13.1"
+"@medusajs/types@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/types@npm:2.13.0"
   dependencies:
     bignumber.js: "npm:^9.1.2"
   peerDependencies:
@@ -3145,18 +3202,18 @@ __metadata:
       optional: true
     vite:
       optional: true
-  checksum: 10c0/07d9ca3b11c27c795fe39526f38a96a26a86e9cb0429132981baae2b0824b72951876c5073dae2aea1740c03b830515907bdbb76fc9bbd5ef51cc974ff3f2a52
+  checksum: 10c0/ebfe3657ae091ad290128cd8121eaf30e90b4bbae8070605bdb0892fe251700bd4965a187d58056c11d0bae925704d50a9f0ff9af4a01e84a25d7cc4274372d8
   languageName: node
   linkType: hard
 
-"@medusajs/ui@npm:4.1.1":
-  version: 4.1.1
-  resolution: "@medusajs/ui@npm:4.1.1"
+"@medusajs/ui@npm:4.1.0":
+  version: 4.1.0
+  resolution: "@medusajs/ui@npm:4.1.0"
   dependencies:
     "@dnd-kit/core": "npm:^6.1.0"
     "@dnd-kit/sortable": "npm:^8.0.0"
     "@dnd-kit/utilities": "npm:^3.2.2"
-    "@medusajs/icons": "npm:2.13.1"
+    "@medusajs/icons": "npm:2.13.0"
     "@radix-ui/react-dialog": "npm:1.1.4"
     "@radix-ui/react-dismissable-layer": "npm:1.1.4"
     "@tanstack/react-table": "npm:8.20.5"
@@ -3174,30 +3231,30 @@ __metadata:
   peerDependencies:
     react: ^18.3.1
     react-dom: ^18.3.1
-  checksum: 10c0/326662f3c529fde19bbe622e6f8e8d049d0fea48893d920d2b08660e73555a84a62adc4c88f906e5d90c28afb020dfe2097dd7382a992ba6100e0b8454df3860
+  checksum: 10c0/6f8d5457086ae1b0114b309f5cfd39b1357d550ce751926ead5b6ac0b689b6e107ceeaa1f36ccfd241d60d455040f77edc158612d88d19e0cc60459400a317b2
   languageName: node
   linkType: hard
 
-"@medusajs/user@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/user@npm:2.13.1"
+"@medusajs/user@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/user@npm:2.13.0"
   dependencies:
     jsonwebtoken: "npm:^9.0.2"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/8d3810811eaf2a0ce15ebe7ab2df3e61bf2ae1170f982700567a51346814351823d032584fb5a26f5bb05bc75f136ae2c2b5451451d5c80e9407122bf4169178
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/29032093fb0591b9137c5d2c25cc854e61d5ad48e7fc594d6551c682e88d802a5ec9ee631da4d8415f5d306bcee98ea5a46362d6564e44903d9b294575a268c2
   languageName: node
   linkType: hard
 
-"@medusajs/utils@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/utils@npm:2.13.1"
+"@medusajs/utils@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/utils@npm:2.13.0"
   dependencies:
     "@graphql-codegen/core": "npm:^4.0.2"
     "@graphql-codegen/typescript": "npm:^4.0.9"
     "@graphql-tools/merge": "npm:^9.0.7"
     "@graphql-tools/schema": "npm:^10.0.6"
-    "@medusajs/deps": "npm:2.13.1"
+    "@medusajs/deps": "npm:2.13.0"
     "@types/pluralize": "npm:^0.0.33"
     bignumber.js: "npm:^9.1.2"
     dotenv: "npm:^16.4.5"
@@ -3209,45 +3266,45 @@ __metadata:
     ulid: "npm:^2.3.0"
   peerDependencies:
     express: ^4.21.0
-  checksum: 10c0/5ff2a315215758c93c00065875fde774ddb8188951e4f716eee232cde18adb8266c7db31949bcd6483886c1d31742d21b2e45a0bf760a45aceec78cabd344109
+  checksum: 10c0/55ab37f8bfe956e435c701d1907170db73d244c54f27821bd24e7585d5bd73dc92cff34f0d2de8c3c0bda06bfe6c39f52657d4376df3c9866dc2c80213ef2ad2
   languageName: node
   linkType: hard
 
-"@medusajs/workflow-engine-inmemory@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/workflow-engine-inmemory@npm:2.13.1"
+"@medusajs/workflow-engine-inmemory@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/workflow-engine-inmemory@npm:2.13.0"
   dependencies:
     cron-parser: "npm:^4.9.0"
     ulid: "npm:^2.3.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/7b6b7bd875446d44d7014248509a2c62ea9d412eedda327e9795f0c61531ac1333f4fffe4faa46099b7141084397f0c77c74c50a74805f01905fe70e80a0b14b
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/6bc666429f20e4d4e5c48b436567ac5b2829cf7feb9c79efa98d4c6ec2940f0ceb431081cd21edf8d1e2dcbec29990203baa20c78127a2a73a8982b526b87d22
   languageName: node
   linkType: hard
 
-"@medusajs/workflow-engine-redis@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/workflow-engine-redis@npm:2.13.1"
+"@medusajs/workflow-engine-redis@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/workflow-engine-redis@npm:2.13.0"
   dependencies:
     bullmq: "npm:5.13.0"
     ioredis: "npm:^5.4.1"
     ulid: "npm:^2.3.0"
   peerDependencies:
-    "@medusajs/framework": 2.13.1
-  checksum: 10c0/d12b6ed1c0010d96be3c3f6a5e9a80cd224bfb12fabc302981e47ab676e2bdee078f3d47f81f939472e1ee8934a4634b55f04a0e04747587128668f49df1bb58
+    "@medusajs/framework": 2.13.0
+  checksum: 10c0/e477430d653c49c59c2321c568736f528773ff1d4929464ba76fd78cbee50d8ce8184cc54a5ae6395f232ebe6aff3f15a07cf91011f036717c7b27b64a3e2783
   languageName: node
   linkType: hard
 
-"@medusajs/workflows-sdk@npm:2.13.1":
-  version: 2.13.1
-  resolution: "@medusajs/workflows-sdk@npm:2.13.1"
+"@medusajs/workflows-sdk@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@medusajs/workflows-sdk@npm:2.13.0"
   dependencies:
-    "@medusajs/deps": "npm:2.13.1"
-    "@medusajs/modules-sdk": "npm:2.13.1"
-    "@medusajs/orchestration": "npm:2.13.1"
-    "@medusajs/utils": "npm:2.13.1"
+    "@medusajs/deps": "npm:2.13.0"
+    "@medusajs/modules-sdk": "npm:2.13.0"
+    "@medusajs/orchestration": "npm:2.13.0"
+    "@medusajs/utils": "npm:2.13.0"
     ulid: "npm:^2.3.0"
-  checksum: 10c0/b07855792c2fc349066d30757b499f2e1deb7ac30d112a62f99b250aa83b52595c5987a78598c1207c3cf5dde189d02fc49632144c57f529a3e54e94b3ef4798
+  checksum: 10c0/98695b46b36c529c29b52007d8e0f12f0ebccc4793ef07a6e506fb6b3b12ed9276a4b6c28e4adffda4ab330c17dfe010a0c744d71aa1c1d96a1e73bdf45b4a26
   languageName: node
   linkType: hard
 
@@ -8260,92 +8317,92 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@swc/core-darwin-arm64@npm:1.15.3":
-  version: 1.15.3
-  resolution: "@swc/core-darwin-arm64@npm:1.15.3"
+"@swc/core-darwin-arm64@npm:1.11.21":
+  version: 1.11.21
+  resolution: "@swc/core-darwin-arm64@npm:1.11.21"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@swc/core-darwin-x64@npm:1.15.3":
-  version: 1.15.3
-  resolution: "@swc/core-darwin-x64@npm:1.15.3"
+"@swc/core-darwin-x64@npm:1.11.21":
+  version: 1.11.21
+  resolution: "@swc/core-darwin-x64@npm:1.11.21"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm-gnueabihf@npm:1.15.3":
-  version: 1.15.3
-  resolution: "@swc/core-linux-arm-gnueabihf@npm:1.15.3"
+"@swc/core-linux-arm-gnueabihf@npm:1.11.21":
+  version: 1.11.21
+  resolution: "@swc/core-linux-arm-gnueabihf@npm:1.11.21"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm64-gnu@npm:1.15.3":
-  version: 1.15.3
-  resolution: "@swc/core-linux-arm64-gnu@npm:1.15.3"
+"@swc/core-linux-arm64-gnu@npm:1.11.21":
+  version: 1.11.21
+  resolution: "@swc/core-linux-arm64-gnu@npm:1.11.21"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm64-musl@npm:1.15.3":
-  version: 1.15.3
-  resolution: "@swc/core-linux-arm64-musl@npm:1.15.3"
+"@swc/core-linux-arm64-musl@npm:1.11.21":
+  version: 1.11.21
+  resolution: "@swc/core-linux-arm64-musl@npm:1.11.21"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@swc/core-linux-x64-gnu@npm:1.15.3":
-  version: 1.15.3
-  resolution: "@swc/core-linux-x64-gnu@npm:1.15.3"
+"@swc/core-linux-x64-gnu@npm:1.11.21":
+  version: 1.11.21
+  resolution: "@swc/core-linux-x64-gnu@npm:1.11.21"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-x64-musl@npm:1.15.3":
-  version: 1.15.3
-  resolution: "@swc/core-linux-x64-musl@npm:1.15.3"
+"@swc/core-linux-x64-musl@npm:1.11.21":
+  version: 1.11.21
+  resolution: "@swc/core-linux-x64-musl@npm:1.11.21"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@swc/core-win32-arm64-msvc@npm:1.15.3":
-  version: 1.15.3
-  resolution: "@swc/core-win32-arm64-msvc@npm:1.15.3"
+"@swc/core-win32-arm64-msvc@npm:1.11.21":
+  version: 1.11.21
+  resolution: "@swc/core-win32-arm64-msvc@npm:1.11.21"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@swc/core-win32-ia32-msvc@npm:1.15.3":
-  version: 1.15.3
-  resolution: "@swc/core-win32-ia32-msvc@npm:1.15.3"
+"@swc/core-win32-ia32-msvc@npm:1.11.21":
+  version: 1.11.21
+  resolution: "@swc/core-win32-ia32-msvc@npm:1.11.21"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@swc/core-win32-x64-msvc@npm:1.15.3":
-  version: 1.15.3
-  resolution: "@swc/core-win32-x64-msvc@npm:1.15.3"
+"@swc/core-win32-x64-msvc@npm:1.11.21":
+  version: 1.11.21
+  resolution: "@swc/core-win32-x64-msvc@npm:1.11.21"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@swc/core@npm:^1.7.28":
-  version: 1.15.3
-  resolution: "@swc/core@npm:1.15.3"
+"@swc/core@npm:1.11.21":
+  version: 1.11.21
+  resolution: "@swc/core@npm:1.11.21"
   dependencies:
-    "@swc/core-darwin-arm64": "npm:1.15.3"
-    "@swc/core-darwin-x64": "npm:1.15.3"
-    "@swc/core-linux-arm-gnueabihf": "npm:1.15.3"
-    "@swc/core-linux-arm64-gnu": "npm:1.15.3"
-    "@swc/core-linux-arm64-musl": "npm:1.15.3"
-    "@swc/core-linux-x64-gnu": "npm:1.15.3"
-    "@swc/core-linux-x64-musl": "npm:1.15.3"
-    "@swc/core-win32-arm64-msvc": "npm:1.15.3"
-    "@swc/core-win32-ia32-msvc": "npm:1.15.3"
-    "@swc/core-win32-x64-msvc": "npm:1.15.3"
+    "@swc/core-darwin-arm64": "npm:1.11.21"
+    "@swc/core-darwin-x64": "npm:1.11.21"
+    "@swc/core-linux-arm-gnueabihf": "npm:1.11.21"
+    "@swc/core-linux-arm64-gnu": "npm:1.11.21"
+    "@swc/core-linux-arm64-musl": "npm:1.11.21"
+    "@swc/core-linux-x64-gnu": "npm:1.11.21"
+    "@swc/core-linux-x64-musl": "npm:1.11.21"
+    "@swc/core-win32-arm64-msvc": "npm:1.11.21"
+    "@swc/core-win32-ia32-msvc": "npm:1.11.21"
+    "@swc/core-win32-x64-msvc": "npm:1.11.21"
     "@swc/counter": "npm:^0.1.3"
-    "@swc/types": "npm:^0.1.25"
+    "@swc/types": "npm:^0.1.21"
   peerDependencies:
     "@swc/helpers": ">=0.5.17"
   dependenciesMeta:
@@ -8372,7 +8429,7 @@ __metadata:
   peerDependenciesMeta:
     "@swc/helpers":
       optional: true
-  checksum: 10c0/79e087b15ffb85089d0a8394646d1ec322bdab070e4b79b761fc0693e80b9a44b85fd9654f49a2a5572779ff6d248ea31de0dd24a9273e326e3774bfebfcc60a
+  checksum: 10c0/d37d21bcc8656e1719c262403eb54f3ec7925493642ca17bf4061ddf67cb327ea2718ad1da749b9db0c6e6e3aeb2d9f0e544939688408c4f89d38982c24612d4
   languageName: node
   linkType: hard
 
@@ -8405,7 +8462,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@swc/types@npm:^0.1.25":
+"@swc/types@npm:^0.1.21":
   version: 0.1.25
   resolution: "@swc/types@npm:0.1.25"
   dependencies:
@@ -11155,14 +11212,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fs-extra@npm:^11.1.1, fs-extra@npm:~11.3.0":
-  version: 11.3.2
-  resolution: "fs-extra@npm:11.3.2"
+"fs-extra@npm:^11.1.1":
+  version: 11.3.3
+  resolution: "fs-extra@npm:11.3.3"
   dependencies:
     graceful-fs: "npm:^4.2.0"
     jsonfile: "npm:^6.0.1"
     universalify: "npm:^2.0.0"
-  checksum: 10c0/f5d629e1bb646d5dedb4d8b24c5aad3deb8cc1d5438979d6f237146cd10e113b49a949ae1b54212c2fbc98e2d0995f38009a9a1d0520f0287943335e65fe919b
+  checksum: 10c0/984924ff4104e3e9f351b658a864bf3b354b2c90429f57aec0acd12d92c4e6b762cbacacdffb4e745b280adce882e1f980c485d9f02c453f769ab4e7fc646ce3
   languageName: node
   linkType: hard
 
@@ -11174,6 +11231,17 @@ __metadata:
     jsonfile: "npm:^4.0.0"
     universalify: "npm:^0.1.0"
   checksum: 10c0/259f7b814d9e50d686899550c4f9ded85c46c643f7fe19be69504888e007fcbc08f306fae8ec495b8b998635e997c9e3e175ff2eeed230524ef1c1684cc96423
+  languageName: node
+  linkType: hard
+
+"fs-extra@npm:~11.3.0":
+  version: 11.3.2
+  resolution: "fs-extra@npm:11.3.2"
+  dependencies:
+    graceful-fs: "npm:^4.2.0"
+    jsonfile: "npm:^6.0.1"
+    universalify: "npm:^2.0.0"
+  checksum: 10c0/f5d629e1bb646d5dedb4d8b24c5aad3deb8cc1d5438979d6f237146cd10e113b49a949ae1b54212c2fbc98e2d0995f38009a9a1d0520f0287943335e65fe919b
   languageName: node
   linkType: hard
 
@@ -13059,10 +13127,11 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "melodi-admin@workspace:."
   dependencies:
-    "@medusajs/admin-sdk": "npm:2.13.1"
-    "@medusajs/cli": "npm:2.13.1"
-    "@medusajs/framework": "npm:2.13.1"
-    "@medusajs/medusa": "npm:2.13.1"
+    "@medusajs/admin-sdk": "npm:2.13.0"
+    "@medusajs/cli": "npm:2.13.0"
+    "@medusajs/draft-order": "npm:^2.13.0"
+    "@medusajs/framework": "npm:2.13.0"
+    "@medusajs/medusa": "npm:2.13.0"
     "@medusajs/test-utils": "npm:2.13.1"
     "@swc/core": "npm:^1.7.28"
     "@swc/jest": "npm:^0.2.36"
@@ -16459,8 +16528,8 @@ __metadata:
   linkType: hard
 
 "winston@npm:^3.9.0":
-  version: 3.18.3
-  resolution: "winston@npm:3.18.3"
+  version: 3.19.0
+  resolution: "winston@npm:3.19.0"
   dependencies:
     "@colors/colors": "npm:^1.6.0"
     "@dabh/diagnostics": "npm:^2.0.8"
@@ -16473,7 +16542,7 @@ __metadata:
     stack-trace: "npm:0.0.x"
     triple-beam: "npm:^1.3.0"
     winston-transport: "npm:^4.9.0"
-  checksum: 10c0/0bd666590d7f1f2e1fa1273b699463e14b2fcf2bab503e16bc62f275c4b52f14c3dda7bb255d5cc4cef046dd3e112c45518ec8f3c3536ab666421b7265d8c45b
+  checksum: 10c0/341a8ccfb726120209d34e2466040e2ca72cadb1a3402c4fc90425facad002b81275675b4ab9b4432a624311bc47ef7c9fb7652c86fca454d2be2f2ee1882226
   languageName: node
   linkType: hard
 
